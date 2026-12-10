@@ -2,7 +2,7 @@
 
 An AI-powered image classification system for recognizing **Indian Cattle and Buffalo Breeds** using **Deep Learning** and **Computer Vision** techniques.
 
-The project uses multiple Convolutional Neural Network (CNN) architectures and Transfer Learning models to classify cattle and buffalo breeds from images with high accuracy.
+The project uses multiple Convolutional Neural Network (CNN) architectures and Transfer Learning models to classify cattle and buffalo breeds from images with high accuracy.              
 
 ---
 
